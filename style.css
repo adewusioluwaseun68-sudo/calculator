@@ -1,0 +1,121 @@
+#parent{
+    position: absolute;
+    width: 100%;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: whitesmoke;
+
+}
+.calculator {
+     position: absolute;
+    width: 400px;
+    height: 590px;
+    background-color: rgb(15, 15, 15);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(20, 25, 25, 0.9);
+}
+
+   
+.greetingsandtime {
+    
+    font-size: 13px;
+    margin-top: 15px;
+    color: rgb(250, 248, 248);
+    font-family: sans-serif;
+    margin-left: 5%;
+    border: 2px solid rgb(255, 255, 255);
+    padding: 5px;
+        border-radius: 5px;
+        width: 50px;
+        background-color: rgb(15, 15, 15);
+}
+.greetingsandtime2 {
+    position: fixed;
+
+    font-size: 13px;
+    margin-top: -28px;
+    color: rgb(250, 248, 248);
+    margin-left: 50%;
+    font-family: sans-serif;
+}
+.box {
+    overflow: hidden;
+}
+#display {
+    position: static;
+    width: 90%;
+    height: 150px;
+    margin-top: 5%;
+    margin-left: 3.5%;
+    display: block;
+    font-size: 24px;
+    text-align: right;
+    padding-right: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+}
+.buttons {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 19px;
+    width: 90%;
+    height: 300px;
+    margin-top: 30px;
+    margin-left: 5%;
+    font-size: 20px;
+    bottom: 20px;
+    border-radius: 10px;
+}
+.buttons button {
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.buttons button:hover {
+    background-color: blue;
+    color: white;
+}
+.buttons .operator  {
+    background-color: rgb(255, 165, 0);
+    color: black;
+}
+.equals{
+    background-color: blue;
+    grid-column: 4;
+    grid-row: 4 / span 2;
+    
+}
+.buttons .percentage {
+    grid-column: 1;
+    grid-row: 5;
+    background-color: rgb(255, 165, 0);
+    color: rgb(0, 0, 0);
+}  
+.buttons .clear {
+     grid-column: 1 ;
+    grid-row: 1 / span 2;
+    background-color: rgb(255, 0, 0);
+    color: rgb(41, 33, 33);
+} 
+.number0 {
+    grid-column: 2;
+    grid-row: 5;
+}
+.number1{
+    grid-column: 3;
+    grid-row: 5;
+}
+.buttons .decimal{
+    background-color: rgb(255, 165, 0);
+}
+
+    
